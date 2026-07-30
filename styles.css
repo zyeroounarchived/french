@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, #0f172a, #1d4ed8);
+}
+
+.app {
+  width: min(90vw, 800px);
+  background: rgba(255, 255, 255, 0.9);
+  color: #111827;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.35);
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.stop-label {
+  margin: 0.4rem 0 1rem;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.scene {
+  min-height: 190px;
+  padding: 1rem;
+  border-radius: 8px;
+  background: #eff6ff;
+}
+
+.speaker {
+  margin: 0;
+  font-weight: 700;
+}
+
+.line {
+  font-size: 1.1rem;
+}
+
+.fact {
+  margin: 0;
+  font-style: italic;
+  color: #1f2937;
+}
+
+.controls {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: #1d4ed8;
+  color: #fff;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
